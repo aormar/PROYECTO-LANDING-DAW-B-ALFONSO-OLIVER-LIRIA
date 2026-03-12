@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft - Registro</title>
+    <!-- Importamos la hoja de estilos generada por Tailwind CLI -->
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="w-full min-h-screen antialiased text-white bg-black flex flex-col">
+
+    <!-- Header / Navbar -->
+    <header class="w-full text-white relative z-50">
+        <div class="flex items-center justify-between px-6 py-4 relative z-50">
+            <!-- Logo Empresa (Texto GIGANTE y 100% Transparente por HTML) -->
+            <a href="./index.html" class="flex-shrink-0">
+                <img src="./logo.svg" alt="CodeCraft" class="h-12 w-auto">
+            </a>
+
+            <!-- Botón Volver a la derecha (Haciendo la función del Hamburguesa/Enlaces de index) -->
+            <a href="index.html" class="flex items-center space-x-2 text-gray-400 hover:text-white transition-colors ml-auto z-50">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+                </svg>
+                <span class="font-medium text-sm hidden sm:inline">Volver a inicio</span>
+            </a>
+        </div>
+        <!-- Línea divisoria sutil para separar la cabecera del resto -->
+        <div class="h-px bg-gray-800 w-full"></div>
+    </header>
+
+    <!-- Main Content - Formulario -->
+    <!-- Retocado pt-16 para separarlo un poco de la cabecera en lugar del margen del botón borrado -->
+    <main class="flex-grow flex flex-col items-center justify-center px-4 md:px-8 w-full pt-16">
+
+        <div class="w-full max-w-md bg-[#0f0f0f] border border-[#1f1f1f] rounded-3xl p-8 sm:p-10 shadow-2xl mb-16">
+            <div class="text-center mb-8">
+                <h1 class="text-3xl font-bold text-white mb-2 tracking-tight">Crea tu cuenta</h1>
+                <p class="text-gray-400 text-sm">Inscríbete hoy al curso completo de CSS</p>
+            </div>
+
+            <form action="#" method="POST" class="space-y-6">
+                <!-- Nombre y Apellidos -->
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Nombre completo</label>
+                    <input type="text" id="name" name="name" required placeholder="Ej: Alfonso García" class="w-full bg-[#1a1a1a] border border-[#333] rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@correo.com" class="w-full bg-[#1a1a1a] border border-[#333] rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                </div>
+
+                <!-- Contraseña -->
+                <div>
+                    <label for="password" class="block text-sm font-medium text-gray-300 mb-2">Contraseña</label>
+                    <input type="password" id="password" name="password" required placeholder="********" class="w-full bg-[#1a1a1a] border border-[#333] rounded-xl px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                </div>
+
+                <!-- Checkbox -->
+                <div class="flex items-center">
+                    <input id="terms" name="terms" type="checkbox" required class="h-4 w-4 bg-[#1a1a1a] border-[#333] rounded text-blue-500 focus:ring-blue-500 focus:ring-offset-black">
+                    <label for="terms" class="ml-3 block text-sm text-gray-400">
+                        Acepto los <a href="#" class="text-blue-400 hover:text-blue-300 underline">Términos y condiciones</a>.
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="w-full bg-white text-black font-bold text-base py-3 rounded-xl hover:bg-gray-200 transition-colors shadow-lg shadow-white/10 mt-4">
+                    Completar Registro
+                </button>
+            </form>
+            
+            <div class="mt-6 text-center">
+                <p class="text-sm text-gray-500">¿Ya tienes cuenta? <a href="#" class="text-white font-medium hover:underline">Inicia sesión</a></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Inicio del Footer -->
+    <footer class="bg-black py-12 px-6 border-t border-gray-900 mt-auto">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            
+            <!-- Enlaces del Footer (Responsivos con flex-wrap) -->
+            <div class="flex flex-row flex-wrap justify-center gap-x-8 gap-y-4 mb-8 w-full text-center">
+                <a href="#" class="text-gray-600 hover:text-gray-300 transition-colors text-sm font-medium">Contáctanos</a>
+                <a href="#" class="text-gray-600 hover:text-gray-300 transition-colors text-sm font-medium">Términos y condiciones</a>
+                <a href="#" class="text-gray-600 hover:text-gray-300 transition-colors text-sm font-medium">Política de privacidad</a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2026 CodeCraft. Todos los derechos reservados.
+                </p>
+            </div>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
